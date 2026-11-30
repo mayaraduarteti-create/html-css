@@ -56,6 +56,9 @@ section {
     font-size: 3vw;
 }
 
+section > p {
+     padding-bottom: 2em;
+}
 section.normal {
     background-color: white;
     color: black;
@@ -64,6 +67,9 @@ section.normal {
 section.imagem {
     background-color: rgb(88, 76, 76);
     color: white;
+    box-shadow: inset 5px 5px 10px 0px rgba(0, 0, 0, 0.621);
+    background-size: cover;
+    background-attachment: fixed;
 
 }
 
@@ -71,6 +77,19 @@ section.imagem > p {
     display: inline-block;
     padding: 5px;
     background-color: rgba(0, 0, 0, 0.481);
+    text-shadow: 2px 1px 0px black;
+}
+
+section#img01 {
+    background-image: url('../imagens/background001.jpg');
+    background-position: right center;
+    
+}
+
+
+section#img02 {
+    background-image: url('../imagens/background002.jpg');
+    
 }
 footer {
     background-color: black;
